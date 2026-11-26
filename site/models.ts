@@ -43,6 +43,11 @@ export const PRESETS: Record<string, ModelPreset> = {
     service: "dashscope", model: "qwen3-vl-flash", baseUrlEnv: "DASHSCOPE_BASE_URL", apiKeyEnv: "DASHSCOPE_API_KEY",
     extra: { enable_thinking: false }, jsonMode: false, vision: true,
   },
+  // AI/ML API: one OpenAI-compatible key for many vendors' models; GPT-4o mini reads images and keeps JSON mode.
+  "aimlapi-gpt-4o-mini": {
+    service: "aimlapi", model: "openai/gpt-4o-mini", baseUrlEnv: "AIMLAPI_BASE_URL", apiKeyEnv: "AIMLAPI_API_KEY",
+    jsonMode: true, vision: true,
+  },
 };
 
 /**
